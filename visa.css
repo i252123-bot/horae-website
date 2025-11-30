@@ -1,0 +1,35 @@
+.visa-box{
+    background-color: snow;
+    text-align: center; 
+    border-radius: 6px;  
+}
+.visa-info{
+    background-color:#e9b4b4 ;
+    border-radius: 6px;  
+    margin: 10px auto;
+    padding: 15px;
+}
+body{
+    background-color: #ffffff;
+    margin: 0;
+}
+header{
+    font-size: 18px;
+    width: 2191%;
+    height: 186%;
+    background-color: snow;
+    align-items: center;
+    display:flex;
+}
+footer{
+    font-size: 18px;
+    width: 2191%;
+    height: 186%;
+    background-color: snow;
+    padding: 30px;
+}
+.main-content{
+    background-color: #d08f8f;
+    min-height: 400px;
+    padding: 20px 0;
+}

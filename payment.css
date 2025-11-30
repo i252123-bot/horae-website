@@ -1,0 +1,40 @@
+header{
+    font-size: 18px;
+    width: 2191%;
+    height: 186%;
+    background-color: snow;
+    align-items: center;
+    display:flex;
+}
+footer{
+    font-size: 18px;
+    width: 2191%;
+    height: 186%;
+    background-color: snow;
+    padding: 30px;
+}
+.payment-box{
+    background-color: #e9b4b4;
+    width: 60%;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+}
+body{
+    margin:0;
+    background-color: #ffffff;
+    width: 85%;
+    padding:0;
+}
+.main-content{
+    background-color: #d08f8f;
+    min-height: 400px;
+    width: 117.65%;
+    padding: 20px 0;
+}
+hr{
+    width: 100vw;
+}
+
+

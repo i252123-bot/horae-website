@@ -1,0 +1,39 @@
+header{
+    font-size: 18px;
+    width: 2191%;
+    height: 186%;
+    background-color: snow;
+    align-items: center;
+    display:flex;
+}
+footer{
+    font-size: 18px;
+    width: 2191%;
+    height: 186%;
+    background-color: snow;
+    padding: 30px;
+}
+table{
+    width: 100%;
+    background-color: #d08f8f; 
+}
+th{
+    text-align: left;
+    font-size: 20px;
+}
+td{
+    vertical-align: middle;
+    font-size: 18px;
+}
+td img{
+    width: 130px;
+    height: 200px;
+}
+td button{
+    padding: 4px 10px;
+    font-size: 18px;
+}
+
+
+
+
